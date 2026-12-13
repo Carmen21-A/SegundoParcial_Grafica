@@ -1,0 +1,11 @@
+EvacuacionesClase.zip
+*.zip
+Build-Windows-EJECUTABLE/
+Build_Windows/
+EvacuacionesClase/__MACOSX/
+EvacuacionesClase/EvacuacionesClase/Videos/
+EvacuacionesClase/EvacuacionesClase/~/
+EvacuacionesClase/EvacuacionesClase/.vscode/
+EvacuacionesClase/EvacuacionesClase/Assets/_Recovery/
+EvacuacionesClase/EvacuacionesClase/Assets/_Recovery.meta
+.DS_Store
