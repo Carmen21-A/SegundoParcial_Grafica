@@ -68,34 +68,18 @@ Después de usar un menú, guardar la escena con **Ctrl + S**.
 - Desde ese momento aparecen **fuegos pequeños en todos los pisos**, uno cada 10 segundos aproximadamente. Estos fuegos **nunca crecen**: siempre se pueden apagar con el extintor y son los de la misión de apagar 3 fuegos.
 
 ### Expansión piso por piso
-Los fuegos grandes no se pueden apagar y van tomando el edificio **de arriba hacia abajo**, un piso cada 4 minutos desde que empieza el incendio:
-
-| Tiempo desde el inicio del incendio | Qué pasa |
-|---|---|
-| 0:00 | Empieza el fuego en la computadora del Lab 45 (Piso 4) |
-| 4:00 | El fuego del **Piso 4** se expande |
-| 8:00 | El fuego llega al **Piso 3** (aviso en pantalla) |
-| 12:00 | Llega al **Piso 2** |
-| 16:00 | Llega al **Piso 1** |
-| 20:00 | Llega a la **Planta Baja** |
-
+Los fuegos grandes no se pueden apagar.
 Cuando un foco grande se expande:
-- **crece casi al doble** de tamaño y echa **más humo**;
-- **se propaga**: cada 18 segundos crea un foco nuevo a 2–3 metros de distancia, por pasillos y aulas. Los focos nuevos nunca atraviesan paredes, porque se revisa que no haya un muro de por medio;
-- hay un máximo de **45 focos** al mismo tiempo, para que el juego no se ponga lento.
-
-A los **4 minutos** el humo llena el edificio: la niebla se vuelve **mucho más densa y oscura** y se ve menos.
+- **crece casi al doble** de tamaño y echa **más humo**.
 
 ### Computadoras e impresoras
 Si el fuego llega a una **computadora** o una **impresora** (por ejemplo, cuando entra a un laboratorio como el **Lab 46**):
 - aparece el aviso *"¡El fuego alcanzó una computadora y se AVIVÓ!"*;
 - la computadora queda **quemada** (negra) y ya no se puede agarrar;
 - se enciende un **foco nuevo sobre la computadora**;
-- ese fuego se **aviva**: crece más, se propaga **unas 3 veces más rápido** (cada 6 segundos en vez de 18) y puede crear el doble de focos nuevos.
+- ese fuego se **aviva**: crece más, se propaga.
 
 Por eso, en los laboratorios llenos de computadoras, el fuego se extiende mucho más rápido.
-
-El fuego no alcanza computadoras de un piso **antes del turno de ese piso**, para que al principio se pueda ver cómo empieza.
 
 ### Humo y daño
 - Cerca de un fuego, el jugador **pierde vida más rápido de pie que agachado** (C).
