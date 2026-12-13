@@ -5,6 +5,16 @@ El jugador tiene que evacuar el edificio, ayudar a otras personas y llegar al **
 
 El proyecto amplía el simulacro de evacuación hecho en clase (scripts del ingeniero en `Assets/Scripts`).
 
+## Ejecutable para Windows
+
+- **Descargar el juego (.zip):** [ver en Google Drive](https://drive.google.com/file/d/1YRARrodXHeYybDHI7XdJLTzw8f2Wyi7b/view?usp=sharing)
+- Descomprimir el ZIP y abrir `EvacuacionesClase.exe`. No hace falta tener Unity instalado.
+
+## Video de la partida
+
+- **Video corto (2:54, acelerado, sin cortes):** [`Videos/Simulacro_Partida_Completa-Version rapida.mp4`](Videos/Simulacro_Partida_Completa-Version%20rapida.mp4)
+- **Video de la partida completa (3:56, menos acelerado):** [ver en Google Drive](https://drive.google.com/file/d/10jaCoVLzqrsWuK19F_ghNMXDFuf8s2Nm/view?usp=sharing)
+
 ---
 
 ## Cómo abrirlo y jugar
