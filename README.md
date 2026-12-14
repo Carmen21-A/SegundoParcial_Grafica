@@ -221,6 +221,29 @@ Se cambian en el **Inspector** del objeto **Simulacro** (componente *Simulacro F
 
 ---
 
+## Historial del desarrollo
+
+El repositorio de GitHub se creó el 10/12/2026, y el proyecto completo se subió el 13/12/2026, incluyendo lo que se aumento en el examen:
+
+| Fecha | Avance |
+|---|---|
+| 07/11/2026 | Se crea el proyecto en clase: escena `Escenario`, carpetas de materiales, prefabs y scripts |
+| 14/11/2026 | Prefabs base del ingeniero (paredes, pisos, marcadores de salida y alarma) y `LimiteEscenario` |
+| 27–28/11/2026 | Sonidos de alarma y fuego, prefab del fuego y `GestorEmergencia` |
+| 04–05/12/2026 | Scripts de emergencia de la clase (`Fuego`, `HumoAmbiente`, `LucesAlarma`, `PersonaEvacuando`), NavMesh y prefab de persona |
+| 10/12/2026 | Llega el enunciado del Segundo Parcial y se crea el repositorio en GitHub |
+| 11/12/2026 | Generador del edificio de la FICCT (`GeneradorFICCT`): 4 pisos, aulas, laboratorios, patio, estacionamiento y materiales, partículas de fuego, humo, espuma y agua, y el **Shader Graph** de las señales de salida|
+| 12/12/2026 | Personas del simulacro (estudiantes, docentes, decano, vicedecano, auxiliares)|
+| 13/12/2026 | Se sube el ejecutable y videos |
+
+Commits del repositorio (13/12/2026):
+
+| Hora | Commit |
+|---|---|
+| 19:46 | README actualizado |
+| 20:09 | Video de la partida y links del video completo y del ejecutable en el README |
+| 20:19 – 20:27 | Ejecutable para Windows, subido por partes (librerías, datos del juego, runtime Mono, UnityPlayer y `.exe`) |
+
 ## Estructura del proyecto
 
 ```
