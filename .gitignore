@@ -1,6 +1,6 @@
 EvacuacionesClase.zip
 *.zip
-Build-Windows-EJECUTABLE/
+Build-Windows-EJECUTABLE/*_BackUpThisFolder_ButDontShipItWithYourGame/
 Build_Windows/
 EvacuacionesClase/__MACOSX/
 EvacuacionesClase/EvacuacionesClase/Videos/
